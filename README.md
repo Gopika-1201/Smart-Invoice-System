@@ -17,5 +17,12 @@ Automatic GST calculation along with invoice number and date generation to simul
 2. Run the executable
 3. Enter item details when prompted
 
+## Screenshots
+
+### Input Screen
+![Input Screen](input.png)
+
+### Output Screen
+![Output Screen](output.png)
 
 
